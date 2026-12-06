@@ -1,0 +1,190 @@
+(footprint "Potentiometer_ACP_CA9_H2,5_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Potentiometer, ACP CA9 H2,5")
+	(tags "Potei ACP CA9 H2,5_Horizontal")
+	(property "Reference" "RV6"
+		(at 2 -4 0)
+		(layer "F.SilkS")
+		(uuid "5200ee8b-6f70-4113-9488-69f02a833ab3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "50k"
+		(at 2 9 0)
+		(layer "F.Fab")
+		(uuid "17f2d6f0-7b99-4917-86a8-2e2ec0b43e9d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://acptechnologies.com/wp-content/uploads/ACP-ACP-Reflowable-Potentiometers-V3.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "72b56994-2cc8-4930-a4b9-88c4d14bd837")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Potentiometer ACP"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8fa9f6c2-04ed-4acd-81c2-4dce580604c1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "potentiometer/THT"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ddcb456d-14ea-4fcd-acb8-063c1e1f8a2c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Reichelt" "ACP 9-SRS 50K"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c7781523-4ce8-4fb7-83b8-673ae9d305f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Potentiometer*")
+	(sheetname "/")
+	(sheetfile "VCO_RPIpico.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.13 2.54)
+		(end 5.5 2.54)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "29741c3c-6f80-4809-ab46-0fb4ba9a1515")
+	)
+	(fp_line
+		(start 0 -2.5)
+		(end 0 7.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d1145cc8-7b10-4e65-96fe-72e5c3f508e4")
+	)
+	(fp_line
+		(start 0 -2.5)
+		(end 4 -2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7bea93cc-df07-4b79-b4d5-e232833a5466")
+	)
+	(fp_line
+		(start 0 7.5)
+		(end 4 7.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a21f4b29-6729-4f83-9c70-47b50ed8eec0")
+	)
+	(fp_line
+		(start 4 7.5)
+		(end 4 -2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0012669a-2449-474e-9e26-74935e4b1e9e")
+	)
+	(fp_rect
+		(start -0.5 -3)
+		(end 4.5 8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "bba8c736-d5e1-437c-9761-20a0c8eba60d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.33 2.54 0)
+		(layer "F.Fab")
+		(uuid "e1293127-17a5-4820-841d-027f24d26707")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.44 1.44)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d1c111a7-b90b-4ff9-b67c-92001857d76f")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 2.54)
+		(size 1.44 1.44)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "866be0a4-64e3-4243-9a2a-1883f7deef27")
+	)
+	(pad "3" thru_hole circle
+		(at 0 5.08)
+		(size 1.44 1.44)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6fa14c6b-29eb-4cde-b7ff-8b20304b7cf0")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Vishay_T73XX_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
