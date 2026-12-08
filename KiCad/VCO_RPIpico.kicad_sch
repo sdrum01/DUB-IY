@@ -6,10 +6,11 @@
 	(paper "A4")
 	(title_block
 		(title "Dubsiren Dub-IY")
-		(date "2025-01-07")
-		(rev "a")
+		(date "2026-12-08")
+		(rev "b")
 		(company "sDRUM")
-		(comment 1 "a) add muting,fix poti connections")
+		(comment 1 "a) fix poti connections")
+		(comment 2 "b) Display added")
 	)
 	(lib_symbols
 		(symbol "Connector:Barrel_Jack"
