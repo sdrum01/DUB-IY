@@ -1114,300 +1114,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:LED_Dual_AAKK"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 5.715 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "LED_Dual_AAKK"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.762 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0.762 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Dual LED, cathodes on pins 3 and 4"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "LED diode bicolor dual"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LED_Dual_AAKK_0_1"
-				(polyline
-					(pts
-						(xy -5.08 2.54) (xy 2.032 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -2.54) (xy 2.032 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 3.81) (xy -1.27 1.27) (xy 1.27 2.54) (xy -1.27 3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 -3.81) (xy 1.27 -2.54) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 4.572)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 3.81) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 -3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 5.08) (xy 3.556 6.604) (xy 2.794 6.604) (xy 3.556 6.604) (xy 3.556 5.842)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 4.064) (xy 4.826 5.588) (xy 4.064 5.588) (xy 4.826 5.588) (xy 4.826 4.826)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 2.54) (xy 1.905 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 -2.54) (xy 1.905 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "LED_Dual_AAKK_1_1"
-				(pin passive line
-					(at -7.62 2.54 0)
-					(length 3.048)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -2.54 0)
-					(length 3.048)
-					(name "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 3.81)
-					(name "K1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 3.81)
-					(name "K2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -4467,6 +4173,12 @@
 		(uuid "1ca94799-e3ab-47f1-91c2-cd40b3b634d6")
 	)
 	(junction
+		(at 236.22 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f4be7cd-7eb5-44a2-96fc-27c809f62e83")
+	)
+	(junction
 		(at 134.62 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4669,12 +4381,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c4b2a409-1f82-41ee-9288-9272687ada88")
-	)
-	(junction
-		(at 236.22 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ccd9e1c4-bf7f-4d42-a1e3-99cdc31f07e7")
 	)
 	(junction
 		(at 124.46 52.07)
@@ -4968,7 +4674,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 157.48) (xy 128.27 157.48)
+			(xy 125.73 157.48) (xy 132.08 157.48)
 		)
 		(stroke
 			(width 0)
@@ -5055,16 +4761,6 @@
 			(type default)
 		)
 		(uuid "1e88b7a8-746f-4982-862c-c78b8bff7635")
-	)
-	(wire
-		(pts
-			(xy 236.22 59.69) (xy 236.22 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20314478-7316-46f5-8bd6-75871234787f")
 	)
 	(wire
 		(pts
@@ -5568,17 +5264,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 162.56) (xy 148.59 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "504fa624-31ee-4552-9c7a-f6ae01d78122")
-	)
-	(wire
-		(pts
-			(xy 125.73 162.56) (xy 128.27 162.56)
+			(xy 125.73 162.56) (xy 132.08 162.56)
 		)
 		(stroke
 			(width 0)
@@ -6005,6 +5691,16 @@
 			(type default)
 		)
 		(uuid "7e3e9626-baf6-44c4-b888-0d7e251ee1bc")
+	)
+	(wire
+		(pts
+			(xy 139.7 157.48) (xy 148.59 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f4b5a3f-b742-4cb3-84e5-0056558dbdf0")
 	)
 	(wire
 		(pts
@@ -6808,16 +6504,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 157.48) (xy 148.59 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d352d7f0-88cf-4599-ba60-72b6e4ba9fe7")
-	)
-	(wire
-		(pts
 			(xy 88.9 152.4) (xy 88.9 153.67)
 		)
 		(stroke
@@ -6955,6 +6641,16 @@
 			(type default)
 		)
 		(uuid "e4eae033-65f6-4ed4-b285-4a431148e590")
+	)
+	(wire
+		(pts
+			(xy 236.22 59.69) (xy 236.22 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5fbc30e-6e4e-4333-905f-62079b40dbeb")
 	)
 	(wire
 		(pts
@@ -7148,6 +6844,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 162.56) (xy 148.59 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcc0d71d-e78d-408c-974d-f2310930fa68")
+	)
+	(wire
+		(pts
 			(xy 213.36 71.12) (xy 208.28 71.12)
 		)
 		(stroke
@@ -7300,7 +7006,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02e4e87f-b5ce-4e27-b062-6ad43948a453")
-		(property "Reference" "C22"
+		(property "Reference" "C14"
 			(at 175.26 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7375,7 +7081,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C22")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -7392,7 +7098,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03c9dfe7-a661-4b6a-bcdb-0136691cbfe7")
-		(property "Reference" "R11"
+		(property "Reference" "R5"
 			(at 60.96 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7466,7 +7172,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R11")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -7484,7 +7190,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "093e10d7-589b-4cdf-9de0-b821afa9f091")
-		(property "Reference" "RV2"
+		(property "Reference" "RV3"
 			(at 161.29 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7563,7 +7269,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "RV2")
+					(reference "RV3")
 					(unit 1)
 				)
 			)
@@ -7581,7 +7287,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09c99a9c-2edd-4bdb-b084-82e59b31322d")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR04"
 			(at 46.99 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -7641,7 +7347,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR014")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -7659,7 +7365,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c1e2f84-18c2-473b-9fad-78f106390419")
-		(property "Reference" "R25"
+		(property "Reference" "R19"
 			(at 204.47 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7732,7 +7438,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R25")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -7750,7 +7456,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0cba007e-2343-41f3-bc36-75e2ad37590d")
-		(property "Reference" "R29"
+		(property "Reference" "R21"
 			(at 204.47 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7823,7 +7529,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R29")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -7840,7 +7546,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d66128b-003f-4d96-bf32-355a6740280b")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR05"
 			(at 53.34 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -7900,7 +7606,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR018")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -7917,7 +7623,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "107c5fcf-0b3e-4de4-b87a-84f78d5289d0")
-		(property "Reference" "SW3"
+		(property "Reference" "SW5"
 			(at 128.524 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7990,7 +7696,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "SW3")
+					(reference "SW5")
 					(unit 1)
 				)
 			)
@@ -8105,7 +7811,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "13a89a83-0c45-41f8-ab4e-df24dcfaf13f")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 276.86 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8197,7 +7903,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -8214,7 +7920,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1605e82d-47ee-44dd-99c4-b563318e1a46")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR025"
 			(at 151.13 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8274,7 +7980,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR08")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -8291,7 +7997,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1753cf4e-89d5-4505-84d9-9eb6961307d0")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR029"
 			(at 166.37 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -8351,7 +8057,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR015")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -8368,7 +8074,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1771c472-0483-4654-8117-537b4b606470")
-		(property "Reference" "SW1"
+		(property "Reference" "SW4"
 			(at 53.34 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8441,7 +8147,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "SW1")
+					(reference "SW4")
 					(unit 1)
 				)
 			)
@@ -8458,7 +8164,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "185ece37-d0c9-4882-94e2-81fd1b82859a")
-		(property "Reference" "R9"
+		(property "Reference" "R3"
 			(at 60.96 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8531,7 +8237,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R9")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -8548,7 +8254,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c80b4f1-0f01-4079-996f-1be87a3ff4b8")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR035"
 			(at 219.71 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -8608,7 +8314,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR028")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -8626,7 +8332,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "204a45b6-1c34-447d-b7d1-2ee1083b948d")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR012"
 			(at 105.41 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8686,7 +8392,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR025")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -8820,7 +8526,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23b9e3e9-43aa-4814-9965-1c7df2ca8201")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR022"
 			(at 144.78 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8880,7 +8586,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR026")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -8897,7 +8603,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "245d9e3a-13bd-478b-b5ba-86594b7592ac")
-		(property "Reference" "C10"
+		(property "Reference" "C3"
 			(at 80.01 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8972,7 +8678,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C10")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -8989,7 +8695,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "253f1051-9a7f-4930-b240-8e4326d9be74")
-		(property "Reference" "D5"
+		(property "Reference" "D3"
 			(at 46.228 145.796 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9062,7 +8768,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "D5")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -9080,7 +8786,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "26cab898-f076-4e0f-868a-cfdc36179bde")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 29.21 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9153,7 +8859,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -9170,7 +8876,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "27c311bc-9a4b-412f-9004-3dfcb91eb649")
-		(property "Reference" "R6"
+		(property "Reference" "R14"
 			(at 170.18 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9243,7 +8949,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R6")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -9260,7 +8966,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a431527-1126-4e5d-908f-db1430d5113e")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR020"
 			(at 137.16 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9320,7 +9026,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR024")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -9337,7 +9043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2abae277-f322-4950-ac77-c72e0463dfd1")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR015"
 			(at 114.3 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9397,7 +9103,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR03")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -9414,7 +9120,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f9aa6bc-e716-4601-b393-9b84038c8c9a")
-		(property "Reference" "R30"
+		(property "Reference" "R24"
 			(at 261.62 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9487,7 +9193,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R30")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -9504,7 +9210,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30d858c0-d096-4dd1-a0a1-2add710d2d5a")
-		(property "Reference" "C21"
+		(property "Reference" "C22"
 			(at 224.79 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9579,7 +9285,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C21")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -9684,7 +9390,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f4cef4c-869e-4340-a74e-d71ad6416f19")
-		(property "Reference" "R5"
+		(property "Reference" "R13"
 			(at 156.21 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9757,7 +9463,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R5")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -9774,7 +9480,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3fe27f9a-b4ab-4c7a-a69e-2cd32314f477")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR028"
 			(at 162.56 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -9834,7 +9540,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR09")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -9851,7 +9557,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "40b91fa2-4550-4a64-8829-2804dbb2a5d1")
-		(property "Reference" "D4"
+		(property "Reference" "D2"
 			(at 46.228 138.176 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9924,7 +9630,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "D4")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -9941,7 +9647,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "46b9e707-4bbd-4d3e-b5d7-105952588b2a")
-		(property "Reference" "U2"
+		(property "Reference" "U3"
 			(at 153.67 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10056,7 +9762,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "U2")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -10074,7 +9780,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b528307-4781-4025-b403-f680260afa6b")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR06"
 			(at 53.34 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -10134,7 +9840,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR017")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -10367,7 +10073,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4f35ed32-8def-4801-bb43-9e463818f2c0")
-		(property "Reference" "D20"
+		(property "Reference" "D1"
 			(at 42.2275 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10440,7 +10146,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "D20")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -10457,7 +10163,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "543f190a-902e-4031-83f7-f280d17e3e17")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR032"
 			(at 176.53 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10517,7 +10223,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR011")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -10535,7 +10241,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5469f395-e629-4714-8ef0-fc5ee6e1b54e")
-		(property "Reference" "RV4"
+		(property "Reference" "RV1"
 			(at 123.19 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10614,7 +10320,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "RV4")
+					(reference "RV1")
 					(unit 1)
 				)
 			)
@@ -10631,7 +10337,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58b2aa3e-b8c7-42ec-a311-ca3f35ecfdc7")
-		(property "Reference" "SW6"
+		(property "Reference" "SW8"
 			(at 128.524 138.684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10704,7 +10410,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "SW6")
+					(reference "SW8")
 					(unit 1)
 				)
 			)
@@ -10721,7 +10427,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58dde1fc-8578-48d5-a4e3-0d0a25682ad6")
-		(property "Reference" "C2"
+		(property "Reference" "C10"
 			(at 136.398 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10796,7 +10502,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C2")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -10890,7 +10596,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5aa719c1-b390-48e8-9d5f-55ecc3055d6e")
-		(property "Reference" "C11"
+		(property "Reference" "C16"
 			(at 191.77 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10965,7 +10671,97 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C11")
+					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 135.89 157.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5ab960a9-1781-4762-a3e7-7a9ee1b75aaa")
+		(property "Reference" "D8"
+			(at 132.842 159.004 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED LFO1"
+			(at 136.144 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+			(at 135.89 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode 3mm red"
+			(at 135.89 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reichelt" ""
+			(at 135.89 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "75e04b36-1056-4569-ad7f-ef227e8425cf")
+		)
+		(pin "1"
+			(uuid "c51f5279-9210-40dd-8a8e-831197133146")
+		)
+		(instances
+			(project "VCO_RPIpico"
+				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -10982,7 +10778,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b31118d-7ce4-4206-a7dc-0b783e5f8b2c")
-		(property "Reference" "SW5"
+		(property "Reference" "SW7"
 			(at 128.524 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11055,7 +10851,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "SW5")
+					(reference "SW7")
 					(unit 1)
 				)
 			)
@@ -11072,7 +10868,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5be38e64-bea6-4dba-b031-12a45e7a939d")
-		(property "Reference" "C4"
+		(property "Reference" "C13"
 			(at 167.64 113.538 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11147,7 +10943,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C4")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -11164,7 +10960,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5cc1cc81-8c94-4a0f-9d86-ac629ca2b1cb")
-		(property "Reference" "C3"
+		(property "Reference" "C12"
 			(at 152.654 110.744 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11239,7 +11035,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C3")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -11256,7 +11052,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ddff78f-008c-4dd5-9f30-18aa055b364c")
-		(property "Reference" "SW4"
+		(property "Reference" "SW6"
 			(at 128.524 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11329,7 +11125,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "SW4")
+					(reference "SW6")
 					(unit 1)
 				)
 			)
@@ -11346,7 +11142,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ed7a259-6fe0-491a-943f-9ee6d522875b")
-		(property "Reference" "SW7"
+		(property "Reference" "SW2"
 			(at 53.34 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11419,7 +11215,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "SW7")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -11436,7 +11232,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5eedf09f-45a9-4da3-a288-41a66e2b9ee6")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR031"
 			(at 172.72 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11496,7 +11292,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR036")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -11513,7 +11309,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "608dc7f0-ccdd-44f6-83f0-3e5a408a5ae5")
-		(property "Reference" "C15"
+		(property "Reference" "C11"
 			(at 132.08 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11588,7 +11384,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C15")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -11605,7 +11401,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "61451c1d-8eb0-40c2-9349-7fe7c01e3312")
-		(property "Reference" "R21"
+		(property "Reference" "R17"
 			(at 204.47 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11678,7 +11474,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R21")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -11695,7 +11491,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "621d2147-db00-44ca-b7c0-394e3ce201d8")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR027"
 			(at 158.75 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11755,7 +11551,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR035")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -11773,7 +11569,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "636b7b0e-0a34-427c-bc7b-2d22ce294dde")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR09"
 			(at 88.9 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -11833,7 +11629,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR04")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -11850,7 +11646,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "64207c88-32de-43a1-9b6f-cef196be3e0d")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR021"
 			(at 139.7 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -11910,7 +11706,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR020")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -11927,7 +11723,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65b06132-39a3-4a6d-a58d-25979d9be626")
-		(property "Reference" "C8"
+		(property "Reference" "C6"
 			(at 106.68 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12002,7 +11798,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C8")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -12019,7 +11815,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66c96de6-65d0-4c61-9269-4c35a98c6bd7")
-		(property "Reference" "D3"
+		(property "Reference" "D6"
 			(at 46.228 168.656 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12092,7 +11888,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "D3")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -12109,7 +11905,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b7d4ae8-57b1-4368-8123-b2fdf54bc1c9")
-		(property "Reference" "R28"
+		(property "Reference" "R22"
 			(at 229.87 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12182,7 +11978,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R28")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -12199,7 +11995,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c3eeb96-0011-4f49-ae5c-b82655f4ce80")
-		(property "Reference" "SW8"
+		(property "Reference" "SW1"
 			(at 53.34 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12272,7 +12068,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "SW8")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -12289,7 +12085,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d8d7119-e468-4bd1-9fc5-3796234c370c")
-		(property "Reference" "C20"
+		(property "Reference" "C17"
 			(at 191.77 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12364,7 +12160,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C20")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -12381,7 +12177,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ecf3da5-69ed-44b7-8155-60b91840e1a7")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR019"
 			(at 134.62 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -12441,7 +12237,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR02")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -12458,7 +12254,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "70824703-28de-46cd-a424-64489d26896a")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR016"
 			(at 123.19 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -12518,93 +12314,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED_Dual_AAKK")
-		(at 135.89 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7429c5c7-b160-4e3f-8c15-19cfc66af139")
-		(property "Reference" "D1"
-			(at 135.763 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED_Dual_AAKK"
-			(at 135.763 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_RGB_Wuerth-PLCC4_3.2x2.8mm_150141M173100"
-			(at 136.652 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 136.652 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual LED, cathodes on pins 3 and 4"
-			(at 135.89 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3d6e0ecf-b48c-44d9-83eb-4af9aaa042eb")
-		)
-		(pin "4"
-			(uuid "c0327273-b109-4807-a6a4-47ee1f35f162")
-		)
-		(pin "1"
-			(uuid "e16400a7-2e8c-4e83-b5c1-c94214f6b90e")
-		)
-		(pin "3"
-			(uuid "8c534a32-336e-4549-b221-4b907d2d7a7d")
-		)
-		(instances
-			(project "VCO_RPIpico"
-				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "D1")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -12621,7 +12331,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79fed789-b19c-49eb-9e45-948955cf246e")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR026"
 			(at 153.67 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -12681,7 +12391,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR021")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -12698,7 +12408,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7cc7ef59-08ff-4ae6-af41-0c631787379d")
-		(property "Reference" "R16"
+		(property "Reference" "R6"
 			(at 60.96 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12771,7 +12481,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R16")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -12789,7 +12499,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80cc66b4-5c63-4b81-bca3-b4ae5b533687")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR024"
 			(at 148.59 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -12850,7 +12560,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR07")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -12867,7 +12577,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "824833d1-63a2-43cc-aed1-1be150b78609")
-		(property "Reference" "D2"
+		(property "Reference" "D7"
 			(at 46.228 176.276 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12940,7 +12650,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "D2")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -12958,7 +12668,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8538b0f4-eb70-4ddd-b38d-321463178c28")
-		(property "Reference" "C16"
+		(property "Reference" "C19"
 			(at 217.17 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13033,7 +12743,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C16")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -13050,7 +12760,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88c0ac71-016a-47b2-b436-ddc54b3488e5")
-		(property "Reference" "SW2"
+		(property "Reference" "SW3"
 			(at 53.34 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13123,7 +12833,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "SW2")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -13233,7 +12943,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8dc6a12b-9c98-48c7-9972-b369c55e2e34")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR07"
 			(at 68.58 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -13293,7 +13003,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR012")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -13310,7 +13020,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8eadb7b3-aded-4371-b770-ca7fe467703e")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR011"
 			(at 99.06 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -13370,7 +13080,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR010")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -13387,7 +13097,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8eee8a0b-6dcb-4791-b3aa-cf43b0b11156")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR017"
 			(at 121.92 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -13447,7 +13157,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR01")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -13465,7 +13175,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9217124b-1d67-4562-9271-7a4a6cbe2fe1")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR014"
 			(at 105.41 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -13525,7 +13235,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR05")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -13542,7 +13252,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9cd4b08a-a670-4bb3-9a57-b7078cbc06e8")
-		(property "Reference" "C14"
+		(property "Reference" "C9"
 			(at 125.73 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13617,7 +13327,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C14")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -13634,7 +13344,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e348880-c42d-4c95-ab24-f7b96451a5ae")
-		(property "Reference" "C5"
+		(property "Reference" "C4"
 			(at 99.06 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13709,7 +13419,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C5")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -13726,7 +13436,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fea1785-8134-469f-9cff-c300d27fccfc")
-		(property "Reference" "C17"
+		(property "Reference" "C21"
 			(at 224.79 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13801,7 +13511,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C17")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -13818,7 +13528,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab5853d9-0018-4e04-9f19-ca43e55ace87")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR037"
 			(at 254 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -13878,7 +13588,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR016")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -13895,7 +13605,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ac1db2ac-9a86-48e4-bed4-d1580054bef6")
-		(property "Reference" "R20"
+		(property "Reference" "R16"
 			(at 204.47 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13968,7 +13678,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R20")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -13985,7 +13695,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad3869ed-3441-4fe4-b08a-7e065dd09e0a")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR013"
 			(at 105.41 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -14045,7 +13755,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR032")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -14062,7 +13772,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4efe4b2-3396-4526-8d7b-693681772979")
-		(property "Reference" "R19"
+		(property "Reference" "R11"
 			(at 130.81 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14135,7 +13845,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R19")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -14152,7 +13862,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba9a786f-849c-4898-8a67-a18fa8a3a2a7")
-		(property "Reference" "R18"
+		(property "Reference" "R8"
 			(at 60.96 177.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14225,7 +13935,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R18")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -14242,7 +13952,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb168014-98b7-4ee6-926f-aae6b4f9a37c")
-		(property "Reference" "C24"
+		(property "Reference" "C1"
 			(at 17.78 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14317,7 +14027,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C24")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -14334,7 +14044,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bbfe081c-12f9-4e28-a162-ceed9d0a3e8e")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR02"
 			(at 31.75 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -14394,7 +14104,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR038")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -14411,7 +14121,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc99dbf0-9a70-4d67-a328-81ac52a6ce1b")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR03"
 			(at 36.83 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -14471,7 +14181,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR029")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -14488,7 +14198,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bca9c80e-0255-4ddf-b8bb-eb9016b610bf")
-		(property "Reference" "R24"
+		(property "Reference" "R18"
 			(at 204.47 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14561,7 +14271,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R24")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -14578,7 +14288,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "beca7404-afa5-4513-a67e-9e9078fb0bcf")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR036"
 			(at 236.22 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -14638,7 +14348,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR030")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -14656,7 +14366,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "beee2fe5-eef5-4aeb-85fc-129ef1884066")
-		(property "Reference" "C6"
+		(property "Reference" "C8"
 			(at 127 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14731,7 +14441,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C6")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -14748,7 +14458,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3215d0f-a669-4510-9b20-f36dd69dcef2")
-		(property "Reference" "R3"
+		(property "Reference" "R10"
 			(at 121.92 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14821,7 +14531,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R3")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -14838,7 +14548,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3db570e-437c-462e-b428-ed9a21d2ec6d")
-		(property "Reference" "R4"
+		(property "Reference" "R12"
 			(at 142.24 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14911,7 +14621,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R4")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -14929,7 +14639,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c42cfefa-71ef-4b65-a193-b096f7d567bb")
-		(property "Reference" "C12"
+		(property "Reference" "C20"
 			(at 214.63 17.78 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15002,7 +14712,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C12")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -15019,7 +14729,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6cce711-7ac9-4481-9bac-7cdf5a685f6c")
-		(property "Reference" "R10"
+		(property "Reference" "R4"
 			(at 60.96 147.32 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15092,7 +14802,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R10")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -15110,7 +14820,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c724aa5f-e32d-4817-9ba3-4f00d27a04e2")
-		(property "Reference" "R22"
+		(property "Reference" "R15"
 			(at 204.47 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15183,7 +14893,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R22")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -15200,7 +14910,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c84f7f2f-7d52-4c7d-b3a1-3f4988af0487")
-		(property "Reference" "R17"
+		(property "Reference" "R7"
 			(at 60.96 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15273,7 +14983,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R17")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -15290,7 +15000,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c87b3c10-7140-4656-9d1d-ff509df558b0")
-		(property "Reference" "D7"
+		(property "Reference" "D5"
 			(at 46.228 161.036 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15363,7 +15073,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "D7")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -15380,7 +15090,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce2d6541-7553-447e-b35b-f03630033f58")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR018"
 			(at 134.62 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -15440,7 +15150,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR031")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -15534,7 +15244,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d20ad8f3-afd1-4820-8b0a-593cdba7e020")
-		(property "Reference" "C19"
+		(property "Reference" "C18"
 			(at 208.28 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15609,7 +15319,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C19")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -15627,7 +15337,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d785b89d-41b9-4ca7-8124-fee44a805d8e")
-		(property "Reference" "RV1"
+		(property "Reference" "RV4"
 			(at 175.26 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15706,7 +15416,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "RV1")
+					(reference "RV4")
 					(unit 1)
 				)
 			)
@@ -15723,7 +15433,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8ea12f1-44e0-4ae6-966e-d950ea214bef")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR030"
 			(at 167.64 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -15783,7 +15493,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR022")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -15800,7 +15510,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "da097fdf-e2f7-40e5-97ce-98f685b30d15")
-		(property "Reference" "R31"
+		(property "Reference" "R1"
 			(at 24.13 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15873,7 +15583,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R31")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -15890,7 +15600,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "da6c450e-a8eb-4bf8-ba11-f2d505c25ccc")
-		(property "Reference" "C13"
+		(property "Reference" "C15"
 			(at 181.61 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15965,7 +15675,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C13")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -15982,7 +15692,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df0df2fc-58ed-4880-bfbb-b913600e4073")
-		(property "Reference" "D6"
+		(property "Reference" "D4"
 			(at 46.228 153.416 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16055,7 +15765,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "D6")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -16072,7 +15782,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e2ac7492-0074-4b59-897d-1608619b221b")
-		(property "Reference" "R27"
+		(property "Reference" "R23"
 			(at 229.87 45.974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16145,7 +15855,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R27")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -16162,7 +15872,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e37d04ce-532f-42f7-b013-18efc946de5f")
-		(property "Reference" "R2"
+		(property "Reference" "R9"
 			(at 121.92 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16235,7 +15945,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R2")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -16253,7 +15963,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e5bbcec1-dac7-44f0-b91a-0ad0cced250d")
-		(property "Reference" "C1"
+		(property "Reference" "C2"
 			(at 50.8 33.4009 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16328,7 +16038,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C1")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -16345,7 +16055,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9469be9-e8cf-41c2-a26e-6071344f6e73")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR023"
 			(at 148.59 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -16405,7 +16115,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR06")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -16422,7 +16132,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ead794b2-0865-4d2e-abc4-626de6ebe325")
-		(property "Reference" "R32"
+		(property "Reference" "R2"
 			(at 29.21 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16495,7 +16205,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R32")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -16512,7 +16222,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed82e875-3cf3-4dbb-832f-84c2af11d473")
-		(property "Reference" "C7"
+		(property "Reference" "C5"
 			(at 95.25 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16587,7 +16297,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C7")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -16605,7 +16315,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f06bc6a4-d80d-41c5-bf80-65c937d03def")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR010"
 			(at 96.52 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -16665,7 +16375,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR023")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -16683,7 +16393,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0d5031a-a588-4b9d-8597-2c8a5511b4c8")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR08"
 			(at 77.47 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -16743,7 +16453,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR013")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -16761,7 +16471,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4ebb1cb-7afb-4343-840e-3141cd3705c5")
-		(property "Reference" "RV3"
+		(property "Reference" "RV2"
 			(at 147.32 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16840,7 +16550,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "RV3")
+					(reference "RV2")
 					(unit 1)
 				)
 			)
@@ -16858,7 +16568,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4fc3605-39f3-48b1-acf5-e0f8ec67b547")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR01"
 			(at 26.67 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -16918,7 +16628,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "#PWR037")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -16935,7 +16645,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6359c66-59b3-4905-8470-9bb10cb6e7dd")
-		(property "Reference" "C9"
+		(property "Reference" "C7"
 			(at 121.92 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17010,7 +16720,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "C9")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -17028,7 +16738,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa59c18d-9c84-42b7-b2c6-75f1c0c28e27")
-		(property "Reference" "R26"
+		(property "Reference" "R20"
 			(at 204.47 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17101,7 +16811,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "R26")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -17119,7 +16829,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fbe6e031-afa1-452e-baea-c1b99e3326ea")
-		(property "Reference" "U3"
+		(property "Reference" "U2"
 			(at 68.58 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17197,7 +16907,97 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "U3")
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 135.89 162.56 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe8384e3-6a49-4d56-be8c-693a5b466800")
+		(property "Reference" "D9"
+			(at 132.842 164.084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED LFO2"
+			(at 136.144 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+			(at 135.89 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode 3mm red"
+			(at 135.89 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reichelt" ""
+			(at 135.89 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "758513d8-3b24-4def-8173-7973f288df53")
+		)
+		(pin "1"
+			(uuid "a58b88af-88b0-45dc-a6d9-6f29171109ef")
+		)
+		(instances
+			(project "VCO_RPIpico"
+				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
+					(reference "D9")
 					(unit 1)
 				)
 			)
