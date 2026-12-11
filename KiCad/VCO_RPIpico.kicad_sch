@@ -209,7 +209,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Audio:AudioJack3_Ground"
+		(symbol "Connector_Audio:AudioJack3_SwitchT"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -225,7 +225,7 @@
 					)
 				)
 			)
-			(property "Value" "AudioJack3_Ground"
+			(property "Value" "AudioJack3_SwitchT"
 				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -257,7 +257,7 @@
 					)
 				)
 			)
-			(property "Description" "Audio Jack, 3 Poles (Stereo / TRS), Grounded Sleeve"
+			(property "Description" "Audio Jack, 3 Poles (Stereo / TRS), Switched T Pole (Normalling)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -290,10 +290,10 @@
 					)
 				)
 			)
-			(symbol "AudioJack3_Ground_0_1"
+			(symbol "AudioJack3_SwitchT_0_1"
 				(rectangle
-					(start -5.08 -2.54)
-					(end -6.35 -5.08)
+					(start -5.08 -5.08)
+					(end -6.35 -7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -304,7 +304,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.905 -2.54) (xy -1.27 -3.175) (xy -0.635 -2.54) (xy -0.635 0) (xy 2.54 0)
+						(xy -1.905 -5.08) (xy -1.27 -5.715) (xy -0.635 -5.08) (xy -0.635 0) (xy 2.54 0)
 					)
 					(stroke
 						(width 0.254)
@@ -316,7 +316,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54) (xy 0.635 -3.175) (xy 1.27 -2.54) (xy 2.54 -2.54)
+						(xy 0 -5.08) (xy 0.635 -5.715) (xy 1.27 -5.08) (xy 2.54 -5.08)
 					)
 					(stroke
 						(width 0.254)
@@ -326,9 +326,21 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy 1.778 -5.334) (xy 2.032 -5.842)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(rectangle
 					(start 2.54 3.81)
-					(end -5.08 -5.08)
+					(end -5.08 -10.16)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -339,7 +351,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 2.54) (xy -2.54 2.54) (xy -2.54 -2.54) (xy -3.175 -3.175) (xy -3.81 -2.54)
+						(xy 2.54 2.54) (xy -2.54 2.54) (xy -2.54 -5.08) (xy -3.175 -5.715) (xy -3.81 -5.08)
 					)
 					(stroke
 						(width 0.254)
@@ -349,26 +361,20 @@
 						(type none)
 					)
 				)
-			)
-			(symbol "AudioJack3_Ground_1_1"
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+				(polyline
+					(pts
+						(xy 2.54 -7.62) (xy 1.778 -7.62) (xy 1.778 -5.334) (xy 1.524 -5.842)
 					)
-					(number "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
+			)
+			(symbol "AudioJack3_SwitchT_1_1"
 				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
@@ -406,7 +412,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 -2.54 180)
+					(at 5.08 -5.08 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -416,6 +422,24 @@
 						)
 					)
 					(number "T"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "TN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4209,6 +4233,12 @@
 		(uuid "34c02e44-9b06-4817-80bb-9068c859fcf2")
 	)
 	(junction
+		(at 262.89 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36304d55-1be5-43f3-8838-c7e0ada096a9")
+	)
+	(junction
 		(at 195.58 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4279,18 +4309,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "70a7b696-a03b-4152-bea4-2e37f7622753")
-	)
-	(junction
-		(at 259.08 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "75bba3c2-73c5-4253-a846-7716f3c55d50")
-	)
-	(junction
-		(at 262.89 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "78a0acf5-8099-4f3f-8fe2-915c514bbe25")
 	)
 	(junction
 		(at 96.52 92.71)
@@ -4429,6 +4447,10 @@
 	(no_connect
 		(at 111.76 104.14)
 		(uuid "1a94a6bf-d83a-4d43-8b9d-efb20a4ee55e")
+	)
+	(no_connect
+		(at 271.78 57.15)
+		(uuid "3426c676-fa45-4edd-bdb7-a6b7fd1b5e83")
 	)
 	(no_connect
 		(at 76.2 109.22)
@@ -5174,16 +5196,6 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 46.99) (xy 259.08 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "485954ac-4677-493e-a42e-b0330baecc35")
-	)
-	(wire
-		(pts
 			(xy 31.75 110.49) (xy 31.75 114.3)
 		)
 		(stroke
@@ -5231,6 +5243,16 @@
 			(type default)
 		)
 		(uuid "4d63de0b-6d1e-4221-b4af-cb6944bffbba")
+	)
+	(wire
+		(pts
+			(xy 262.89 52.07) (xy 262.89 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d8c5929-c417-4298-83de-ff22cb6b3aaa")
 	)
 	(wire
 		(pts
@@ -6184,16 +6206,6 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 57.15) (xy 276.86 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b96d1613-5028-4b0c-8c4d-cd3d16fb3c87")
-	)
-	(wire
-		(pts
 			(xy 31.75 114.3) (xy 76.2 114.3)
 		)
 		(stroke
@@ -6241,16 +6253,6 @@
 			(type default)
 		)
 		(uuid "bab2bd9c-3abf-4069-9101-13671c8bd0da")
-	)
-	(wire
-		(pts
-			(xy 262.89 52.07) (xy 271.78 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bad3dce7-5c7a-48ab-b57a-f08ce2fb7e61")
 	)
 	(wire
 		(pts
@@ -6594,6 +6596,16 @@
 	)
 	(wire
 		(pts
+			(xy 270.51 54.61) (xy 271.78 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de878374-0dfb-4f34-8bfd-87bf227699ce")
+	)
+	(wire
+		(pts
 			(xy 36.83 177.8) (xy 39.37 177.8)
 		)
 		(stroke
@@ -6851,6 +6863,16 @@
 			(type default)
 		)
 		(uuid "fcc0d71d-e78d-408c-974d-f2310930fa68")
+	)
+	(wire
+		(pts
+			(xy 259.08 46.99) (xy 271.78 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd174e96-f2c8-4105-8cd5-7dcc425ebc46")
 	)
 	(wire
 		(pts
@@ -7623,7 +7645,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "107c5fcf-0b3e-4de4-b87a-84f78d5289d0")
-		(property "Reference" "SW5"
+		(property "Reference" "SW8"
 			(at 128.524 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7643,7 +7665,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
+		(property "Footprint" "switches:SW_PUSH-12mm_6mm_kombi"
 			(at 123.19 127 0)
 			(hide yes)
 			(show_name no)
@@ -7696,7 +7718,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "SW5")
+					(reference "SW8")
 					(unit 1)
 				)
 			)
@@ -7794,116 +7816,6 @@
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
 					(reference "RV5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Audio:AudioJack3_Ground")
-		(at 276.86 49.53 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "13a89a83-0c45-41f8-ab4e-df24dcfaf13f")
-		(property "Reference" "J2"
-			(at 276.86 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "AudioJack3_Ground"
-			(at 264.922 58.928 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3514N_Horizontal"
-			(at 276.86 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 276.86 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS), Grounded Sleeve"
-			(at 276.86 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Articlecode" "Reichelt: EBS 35"
-			(at 276.86 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reichelt" "EBS 35 "
-			(at 276.86 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "T"
-			(uuid "3ad95ff5-e937-4453-8ab3-0fdbdfdd77a5")
-		)
-		(pin "R"
-			(uuid "b09aae32-bad2-42e2-83d1-6af4b34a63a9")
-		)
-		(pin "S"
-			(uuid "99bced28-0aa2-4b16-a35c-09e7b7fc4245")
-		)
-		(pin "G"
-			(uuid "ec2590e1-3895-40f9-9bd8-4c41ff3c45b1")
-		)
-		(instances
-			(project "VCO_RPIpico"
-				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -9121,7 +9033,7 @@
 		(dnp no)
 		(uuid "2f9aa6bc-e716-4601-b393-9b84038c8c9a")
 		(property "Reference" "R24"
-			(at 261.62 48.26 90)
+			(at 261.366 48.514 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9130,7 +9042,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "1k"
 			(at 266.7 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10337,7 +10249,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58b2aa3e-b8c7-42ec-a311-ca3f35ecfdc7")
-		(property "Reference" "SW8"
+		(property "Reference" "SW5"
 			(at 128.524 138.684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10357,7 +10269,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
+		(property "Footprint" "switches:SW_PUSH-12mm_6mm_kombi"
 			(at 123.19 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -10410,7 +10322,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "SW8")
+					(reference "SW5")
 					(unit 1)
 				)
 			)
@@ -10778,7 +10690,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b31118d-7ce4-4206-a7dc-0b783e5f8b2c")
-		(property "Reference" "SW7"
+		(property "Reference" "SW6"
 			(at 128.524 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10798,7 +10710,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
+		(property "Footprint" "switches:SW_PUSH-12mm_6mm_kombi"
 			(at 123.19 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -10851,7 +10763,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "SW7")
+					(reference "SW6")
 					(unit 1)
 				)
 			)
@@ -11052,7 +10964,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ddff78f-008c-4dd5-9f30-18aa055b364c")
-		(property "Reference" "SW6"
+		(property "Reference" "SW7"
 			(at 128.524 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11072,7 +10984,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
+		(property "Footprint" "switches:SW_PUSH-12mm_6mm_kombi"
 			(at 123.19 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11125,7 +11037,7 @@
 		(instances
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
-					(reference "SW6")
+					(reference "SW7")
 					(unit 1)
 				)
 			)
@@ -11630,6 +11542,94 @@
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack3_SwitchT")
+		(at 276.86 49.53 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "640031ee-ca2e-425b-9fe6-77eafb0ca7f0")
+		(property "Reference" "J2"
+			(at 277.114 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "AudioJack3_SwitchT"
+			(at 264.668 61.214 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3514N_Horizontal"
+			(at 276.86 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 276.86 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS), Switched T Pole (Normalling)"
+			(at 276.86 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "T"
+			(uuid "0a42622f-142c-4a0f-8b32-ebda4a49f7db")
+		)
+		(pin "TN"
+			(uuid "045547a3-f752-430f-8d3f-ae255db8f9cb")
+		)
+		(pin "R"
+			(uuid "c0206d12-9b42-47c7-9404-9e157eb0b0e1")
+		)
+		(pin "S"
+			(uuid "dfe592f2-685e-4643-8f53-0070c8fa5bf6")
+		)
+		(instances
+			(project "VCO_RPIpico"
+				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -16454,6 +16454,96 @@
 			(project "VCO_RPIpico"
 				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 266.7 54.61 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f23fd228-fe91-46d2-b9d2-d662ad398495")
+		(property "Reference" "R25"
+			(at 266.446 56.896 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 266.7 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 266.7 52.832 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 266.7 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reichelt" "RK09K113-LIN10K "
+			(at 266.7 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b3f6816-4d4d-41ee-9ff7-e098d50f8bc6")
+		)
+		(pin "2"
+			(uuid "e36d3c2c-2aa8-423e-8bc8-f4ee3d547916")
+		)
+		(instances
+			(project "VCO_RPIpico"
+				(path "/0d855e99-162c-4989-8fe3-f98154ec6843"
+					(reference "R25")
 					(unit 1)
 				)
 			)
