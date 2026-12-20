@@ -77,7 +77,16 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "starved_thermal|124500000|83537500|303eb660-6564-4ab8-924f-b394e83dcfd1|38043406-ef77-42f7-a022-9ec0aae77162|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|152325000|83000000|303eb660-6564-4ab8-924f-b394e83dcfd1|24178f12-e3d2-4e5c-af73-8c54f8197a4b|B.Cu",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -102,7 +111,7 @@
         "hole_clearance": "error",
         "hole_near_hole": "error",
         "hole_to_hole": "error",
-        "holes_co_located": "warning",
+        "holes_co_located": "error",
         "invalid_outline": "error",
         "isolated_copper": "warning",
         "item_on_disabled_layer": "error",
@@ -708,7 +717,7 @@
         "uuid": "0d855e99-162c-4989-8fe3-f98154ec6843"
       }
     ],
-    "used_designators": "J3,R25,R31-32,D1,D8,Q1,C18,C25,#PWR17-18,#PWR37-38,RV7,U1",
+    "used_designators": "J3,R25,R31-32,C18,C25,Q1,D1,D8,#PWR17-18,#PWR37-38,RV7,U1",
     "variants": []
   },
   "sheets": [
