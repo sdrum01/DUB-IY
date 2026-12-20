@@ -83,6 +83,10 @@
           ""
         ],
         [
+          "starved_thermal|126350000|97050000|303eb660-6564-4ab8-924f-b394e83dcfd1|7f442b93-dc7f-4b04-b861-a470935cad49|B.Cu",
+          ""
+        ],
+        [
           "starved_thermal|152325000|83000000|303eb660-6564-4ab8-924f-b394e83dcfd1|24178f12-e3d2-4e5c-af73-8c54f8197a4b|B.Cu",
           ""
         ]
@@ -649,6 +653,24 @@
           "group_by": false,
           "label": "Articlecode",
           "name": "Articlecode",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
           "show": false
         }
       ],
